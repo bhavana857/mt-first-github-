@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Dish Grand — Hotel Dining &amp; Menu Studio</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #1e1b18;
+      --muted: #5c554e;
+      --accent: #8c4a27;
+      --accent-soft: #f3eae3;
+      --border: #e5dfd7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    header p {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.5rem 3rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 10px rgba(30, 27, 24, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+    .embed-frame {
+      width: 100%;
+      min-height: 640px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fdfcfa;
+    }
+    .actions {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    a.btn.secondary {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily Dish Grand — Hotel Dining &amp; Menu Studio</h1>
+    <p>Full-Page Dining Menu Embed</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <span class="badge">Dining Menu</span>
+      <h2>Full-Page Menu View</h2>
+      <p class="note">
+        The live Google Sites page embeds external files inside an iframe that was not exposed in the static page text.
+        You can view the live page directly or load it below if your browser allows framing.
+      </p>
+      <iframe
+        class="embed-frame"
+        src="https://sites.google.com/view/dailydishgrandhoteldiningmenus/full-page-embed"
+        title="Daily Dish Grand Hotel Dining Menus"
+        loading="lazy"
+      ></iframe>
+      <div class="actions">
+        <a class="btn" href="https://sites.google.com/view/dailydishgrandhoteldiningmenus/full-page-embed" target="_blank" rel="noopener noreferrer">
+          Open Live Menu Page
+        </a>
+        <a class="btn secondary" href="https://sites.google.com/view/dailydishgrandhoteldiningmenus/" target="_blank" rel="noopener noreferrer">
+          Visit Site Home
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Daily Dish Grand — Hotel Dining &amp; Menu Studio
+  </footer>
+</body>
+</html>
